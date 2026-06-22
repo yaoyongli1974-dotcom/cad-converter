@@ -1,0 +1,10 @@
+# CAD Converter Requirements
+# 核心依赖
+ezdxf>=1.0.0
+matplotlib>=3.5.0
+
+# 日志
+colorlog>=6.0.0
+
+# 进度条
+tqdm>=4.60.0
